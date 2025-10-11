@@ -1,0 +1,16 @@
+# Misc OS
+.DS_Store
+Thumbs.db
+
+# Misc IDE
+.vscode
+.idea
+
+# AI Settings
+.claude
+
+# Javascript
+node_modules
+
+# Bundle Output
+dist
